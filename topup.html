@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เติมเงิน • น้อย vs วัดshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">น้อย vs วัด <span>SHOP</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="shop.html">ร้านค้า</a>
+        <a href="topup.html" class="active">เติมเงิน</a>
+        <a href="history.html">ประวัติการสั่งซื้อ</a>
+      </nav>
+      <div class="nav-auth" id="nav-auth"></div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="panel">
+      <h2 style="margin-bottom:6px;">เติมเงินเข้าระบบ</h2>
+      <p style="color:var(--muted); margin-bottom:20px;">
+        ยอดเงินคงเหลือปัจจุบัน: <strong id="user-balance-display" style="color:var(--primary);">฿0.00</strong>
+      </p>
+
+      <div class="tabs" style="margin-bottom:20px;">
+        <button class="tab-btn active topup-tab" data-tab="angpao">🧧 ซองอั่งเปา TrueMoney</button>
+        <button class="tab-btn topup-tab" data-tab="qr">📱 สแกน QR พร้อมเพย์</button>
+      </div>
+
+      <!-- ฟอร์มซองอั่งเปา -->
+      <form id="angpao-form">
+        <div class="form-group">
+          <label>ลิงก์ซองอั่งเปา TrueMoney Wallet</label>
+          <input type="url" id="angpao-link" class="input" placeholder="https://gift.truemoney.com/campaign/?v=..." required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">ยืนยันการเติมเงิน (ทดสอบ +100฿)</button>
+      </form>
+
+      <!-- ฟอร์ม QR พร้อมเพย์ -->
+      <form id="qr-form" style="display:none;">
+        <div class="form-group">
+          <label>จำนวนเงินที่ต้องการเติม (บาท)</label>
+          <input type="number" id="qr-amount" class="input" min="10" value="100" required>
+        </div>
+        <div style="text-align:center; margin:16px 0;">
+          <img src="https://i.ibb.co/8hN3n4t/004999148399289-20261122-224719.jpg" alt="QR Code" style="margin:0 auto; border-radius:12px;">
+          <p style="font-size:0.85rem; color:var(--muted); margin-top:8px;"></p>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">ยืนยันการโอนเงิน (จำลองเติมเครดิต)</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>น้อย vs วัด shop </strong> — ระบบเติมเงินอัตโนมัติ</div>
+      <div><a href="shop.html">ไปหน้าร้านค้า →</a></div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

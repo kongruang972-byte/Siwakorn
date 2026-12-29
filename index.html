@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก • น้อย shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">น้อย vs วัด<span>SHOP</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="active">หน้าแรก</a>
+        <a href="shop.html">ร้านค้า</a>
+        <a href="topup.html">เติมเงิน</a>
+        <a href="history.html">ประวัติการสั่งซื้อ</a>
+      </nav>
+      <div class="nav-auth" id="nav-auth"></div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- แถบประกาศ -->
+    <div class="announcement">
+      <span class="tag-red">ประกาศ</span>
+      <span id="announcement-text"></span>
+    </div>
+
+    <!-- แบนเนอร์สไลด์ -->
+    <section class="hero-slider">
+      <div class="slider-track" id="slider-track"></div>
+      <button class="slider-btn prev" id="prev-slide">❮</button>
+      <button class="slider-btn next" id="next-slide">❯</button>
+    </section>
+
+    <!-- สถิติร้าน -->
+    <section class="stats-grid" id="stats-grid"></section>
+
+    <!-- หมวดหมู่แนะนำ -->
+    <div class="section-head">
+      <h2>หมวดหมู่แนะนำ</h2>
+      <a href="shop.html" class="btn btn-outline btn-sm">ดูทั้งหมด →</a>
+    </div>
+    <section class="grid-4" id="category-grid"></section>
+
+    <!-- สินค้าแนะนำ -->
+    <div class="section-head">
+      <h2>สินค้าแนะนำ</h2>
+      <a href="shop.html" class="btn btn-outline btn-sm">ดูสินค้าทั้งหมด →</a>
+    </div>
+    <section class="grid-4" id="featured-grid"></section>
+  </main>
+
+  <!-- Modal รายละเอียดสินค้า -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal">
+      <img id="modal-img" src="" alt="สินค้า" style="width:100%; height:200px; object-fit:cover;">
+      <div class="modal-body">
+        <h3 id="modal-title"></h3>
+        <div style="display:flex; justify-content:space-between; margin-top:8px;">
+          <span class="price" id="modal-price"></span>
+          <span class="stock" id="modal-stock"></span>
+        </div>
+        <div class="modal-desc" id="modal-desc"></div>
+        <div class="modal-actions">
+          <button class="btn btn-outline" id="modal-close">ปิด</button>
+          <button class="btn btn-primary" id="modal-buy-btn">สั่งซื้อเลย</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>น้อย vs วัดSHOP</strong> ร้านขายอะไรก็ได้รำคาญ</div>
+      <div>ติดต่อแอดมินไนท์: Facebook / Line / Discord </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

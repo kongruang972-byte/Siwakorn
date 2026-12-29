@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบ • น้อย vs วัด shop </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">น้อย vs วัด <span>SHOP</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="shop.html">ร้านค้า</a>
+        <a href="topup.html">เติมเงิน</a>
+        <a href="history.html">ประวัติการสั่งซื้อ</a>
+      </nav>
+      <div class="nav-auth" id="nav-auth"></div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="panel">
+      <div class="tabs" style="margin-bottom:20px;">
+        <button class="tab-btn active auth-tab" data-mode="login">เข้าสู่ระบบ</button>
+        <button class="tab-btn auth-tab" data-mode="register">สมัครสมาชิก</button>
+      </div>
+
+      <h2 id="auth-title" style="margin-bottom:16px;">เข้าสู่ระบบ</h2>
+
+      <form id="auth-form">
+        <div class="form-group">
+          <label>ชื่อผู้ใช้ (Username)</label>
+          <input type="text" id="auth-username" class="input" placeholder="กรอกชื่อผู้ใช้" required>
+        </div>
+        <div class="form-group">
+          <label>รหัสผ่าน (Password)</label>
+          <input type="password" id="auth-password" class="input" placeholder="กรอกรหัสผ่าน" required>
+        </div>
+        <div class="form-group" id="confirm-group" style="display:none;">
+          <label>ยืนยันรหัสผ่าน</label>
+          <input type="password" id="auth-confirm" class="input" placeholder="กรอกรหัสผ่านอีกครั้ง">
+        </div>
+        <button type="submit" id="auth-submit" class="btn btn-primary" style="width:100%;">เข้าสู่ระบบ</button>
+      </form>
+      <p style="font-size:0.82rem; color:var(--muted); margin-top:14px; text-align:center;">
+        *โหมดทดสอบหน้าบ้าน: ล็อกอินแล้วจะได้รับเครดิตจำลอง 500฿ สำหรับลองกดซื้อสินค้า
+      </p>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
